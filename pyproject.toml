@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "nightowl"
+version = "1.0.0"
+description = "A cross-platform CLI tool that automatically switches system dark/light mode based on sunrise/sunset times."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "NightOwl Contributors"}
+]
+keywords = ["dark-mode", "light-mode", "sunrise", "sunset", "cli", "theme"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "click>=8.0",
+    "requests>=2.28",
+    "suntime>=1.3",
+    "schedule>=1.2",
+    "pyyaml>=6.0",
+    "pystray>=0.19; sys_platform == 'win32'",
+]
+
+[project.scripts]
+nightowl = "nightowl.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/nightowl/nightowl"
+Repository = "https://github.com/nightowl/nightowl"
+Issues = "https://github.com/nightowl/nightowl/issues"
